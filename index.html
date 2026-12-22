@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MEJ MULTISERVICES INC | María Jiménez — Servicios Empresariales y Red de Profesionales</title>
+  <meta name="description"
+    content="MEJ MULTISERVICES INC — Te ayudamos a crear tu compañía desde cero. Impuestos, registro de LLC y EIN, nómina, contabilidad, seguros, notaría y directorio de profesionales.">
+
+  <!-- Tipografías gratuitas Google Fonts (con respaldo offline automático en CSS) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Hojas de estilo modulares -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+  <!-- ======================================================================
+       HEADER PRINCIPAL Y NAVEGACIÓN DE 2 PESTAÑAS
+       ====================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <button type="button" class="brand-lockup" data-tab-target="inicio"
+        aria-label="Ir al inicio de MEJ MULTISERVICES INC">
+        <span class="brand-logo-wrap">
+          <img src="assets/images/logo-mej.png.png" alt="MEJ MULTISERVICES INC" class="brand-logo-img">
+        </span>
+      </button>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <button type="button" class="nav-tab is-active" data-tab-target="inicio" aria-controls="panel-inicio"
+          aria-selected="true">
+          <span class="diamond" aria-hidden="true"></span>
+          Inicio
+        </button>
+        <button type="button" class="nav-tab" data-tab-target="profesionales" aria-controls="panel-profesionales"
+          aria-selected="false">
+          <span class="diamond" aria-hidden="true"></span>
+          Encuentra tu Profesional
+        </button>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+18137706121" aria-label="Llamar al (813) 770-6121">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path
+              d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          (813) 770-6121
+        </a>
+        <a class="btn btn--primary btn--sm" href="#contacto" data-scroll-home="contacto">Contáctanos</a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false"
+          aria-controls="mobile-nav-drawer" aria-label="Abrir menú">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú Móvil -->
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer">
+      <div class="container mobile-links">
+        <button type="button" class="btn btn--primary" data-tab-target="inicio">Inicio — Empresa y Servicios</button>
+        <button type="button" class="btn btn--outline" data-tab-target="profesionales">Encuentra tu Profesional</button>
+        <a class="btn btn--whatsapp"
+          href="https://wa.me/18137706121?text=Hola%20MEJ%20MULTISERVICES%20INC%2C%20quisiera%20informaci%C3%B3n%20sobre%20sus%20servicios."
+          target="_blank" rel="noopener noreferrer">
+          WhatsApp (813) 770-6121
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====================================================================
+         PESTAÑA 1: INICIO
+         ==================================================================== -->
+    <section id="panel-inicio" class="tab-panel is-active" aria-label="Inicio">
+
+      <!-- 1.1 Hero Editorial (Fiel al Flyer) -->
+      <div class="hero-section">
+        <div class="container">
+          <div class="flyer-frame">
+            <div class="hero-grid">
+              <div class="hero-content">
+                <p class="hero-company">MEJ MULTISERVICES INC</p>
+                <p class="hero-leader-name">Maria Jimenez</p>
+
+                <div class="editorial-divider">
+                  <span class="diamond" aria-hidden="true"></span>
+                </div>
+
+                <h1 class="hero-title">
+                  Te ayudamos a crear tu compañía <span>desde cero.</span>
+                </h1>
+
+                <p class="hero-desc">
+                  Asesoría integral, humana y confiable para personas, emprendedores y negocios en crecimiento. Desde la
+                  constitución de tu LLC o Corporación hasta impuestos, nómina, seguros y servicios de notaría bajo un
+                  mismo respaldo.
+                </p>
+
+                <div class="hero-cta-group">
+                  <a href="#servicios" class="btn btn--primary" data-scroll-home="servicios">
+                    Explorar Servicios Corporativos
+                  </a>
+                  <button type="button" class="btn btn--gold" data-tab-target="profesionales">
+                    Encuentra tu Profesional
+                  </button>
+                </div>
+
+                <ul class="hero-pills" aria-label="Áreas principales">
+                  <li class="hero-pill"><span class="diamond" aria-hidden="true"></span> Impuestos</li>
+                  <li class="hero-pill"><span class="diamond" aria-hidden="true"></span> LLC &amp; EIN</li>
+                  <li class="hero-pill"><span class="diamond" aria-hidden="true"></span> Payroll &amp; Bookkeeping</li>
+                  <li class="hero-pill"><span class="diamond" aria-hidden="true"></span> Seguros</li>
+                  <li class="hero-pill"><span class="diamond" aria-hidden="true"></span> Notaría</li>
+                </ul>
+              </div>
+
+              <!-- Retrato Principal de María Jiménez (Sin alterar rasgos físicos) -->
+              <div class="hero-visual">
+                <div class="portrait-showcase">
+                  <div class="hero-floating-card hero-floating-card--top float-badge">
+                    <span class="diamond" aria-hidden="true"></span>
+                    <span>Acompañamiento Integral</span>
+                  </div>
+
+                  <div class="portrait-circle portrait-ring-pulse">
+                    <img src="assets/images/maria-jimenez.png" alt="María Jiménez — Directora de MEJ MULTISERVICES INC">
+                  </div>
+
+                  <div class="portrait-caption">
+                    <strong>Maria Jimenez</strong>
+                    <span>MEJ MULTISERVICES INC</span>
+                  </div>
+
+                  <div class="hero-floating-card hero-floating-card--bottom float-badge--delayed">
+                    <span class="diamond" aria-hidden="true"></span>
+                    <span>(813) 770-6121</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 1.2 Quiénes Somos -->
+      <section id="quienes-somos" class="section section--alt">
+        <div class="container about-grid">
+          <div class="about-collage reveal">
+            <figure class="collage-photo">
+              <img src="assets/images/corporate-consulting.jpg"
+                alt="Sesión de asesoría empresarial y fiscal en MEJ MULTISERVICES INC" loading="lazy">
+            </figure>
+            <figure class="collage-photo collage-photo--offset">
+              <img src="assets/images/office-services.jpg"
+                alt="Documentos corporativos, contabilidad y sello de notaría" loading="lazy">
+            </figure>
+          </div>
+
+          <div class="reveal" data-delay="1">
+            <span class="eyebrow"><span class="diamond" aria-hidden="true"></span> Quiénes Somos</span>
+            <h2 class="section-title">Respaldo profesional para construir y proteger tu patrimonio</h2>
+            <div class="editorial-divider"><span class="diamond" aria-hidden="true"></span></div>
+            <p>
+              En <strong>MEJ MULTISERVICES INC</strong>, liderados por <strong>María Jiménez</strong>, acompañamos a
+              emprendedores, familias y dueños de empresas en cada paso administrativo, tributario y operativo de su
+              negocio.
+            </p>
+            <p style="margin-top: 0.85rem;">
+              Sabemos que iniciar o mantener una compañía requiere orden, cumplimiento y aliados de confianza. Por eso
+              reunimos en un solo lugar la gestión corporativa clave y, además, te conectamos con una red verificada de
+              profesionales y oficios especializados.
+            </p>
+
+            <blockquote class="about-quote">
+              <p>“Nuestro compromiso es simplificar lo complejo para que tú te concentres en hacer crecer tu empresa con
+                tranquilidad.”</p>
+            </blockquote>
+
+            <div class="about-pillars">
+              <div class="about-pillar">
+                <span class="diamond" aria-hidden="true"></span>
+                <div>
+                  <strong>Atención Personalizada</strong>
+                  <p class="form-hint">Trato directo y seguimiento cercano en cada trámite.</p>
+                </div>
+              </div>
+              <div class="about-pillar">
+                <span class="diamond" aria-hidden="true"></span>
+                <div>
+                  <strong>Soluciones Todo en Uno</strong>
+                  <p class="form-hint">Registro, impuestos, nómina, seguros y notaría integrados.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1.3 Servicios Corporativos de MEJ MULTISERVICES INC -->
+      <section id="servicios" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="eyebrow"><span class="diamond" aria-hidden="true"></span> Servicios Corporativos</span>
+            <h2 class="section-title">Servicios oficiales de MEJ MULTISERVICES INC</h2>
+            <p class="section-lead">
+              Te ayudamos a crear tu compañía desde cero y a mantenerla al día. Selecciona cada servicio para conocer su
+              alcance y solicitar asesoría.
+            </p>
+          </div>
+
+          <div class="services-explorer">
+            <div class="flyer-services-list reveal" id="services-list" role="tablist"
+              aria-label="Lista de servicios corporativos">
+              <!-- Renderizado dinámico desde js/data/services.js -->
+            </div>
+
+            <article class="service-detail-card reveal" data-delay="1" id="service-detail-card" aria-live="polite">
+              <!-- Detalle dinámico del servicio seleccionado -->
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1.4 Showcase Multimedia (Video Corporativo + Galería Dinámica) -->
+      <section id="multimedia" class="section section--alt">
+        <div class="container">
+          <div class="media-showcase reveal">
+            <div>
+              <div class="video-stage is-reel-mode" id="video-stage">
+                <video id="corporate-video" controls preload="metadata" poster="assets/images/corporate-consulting.jpg">
+                  <source src="assets/videos/corporate-overview.mp4" type="video/mp4">
+                </video>
+
+                <!-- Reel visual interactivo automático cuando no hay archivo .mp4 local -->
+                <div class="reel-fallback" id="reel-fallback" aria-label="Presentación visual corporativa">
+                  <div class="reel-slide is-active" data-slide="0">
+                    <img src="assets/images/corporate-consulting.jpg"
+                      alt="Asesoría estratégica de creación de compañías">
+                    <div class="reel-overlay">
+                      <span class="reel-caption-tag">Capítulo 01 · Desde Cero</span>
+                      <p class="reel-caption-title">Constitución de Corporaciones, LLC y obtención del EIN</p>
+                    </div>
+                  </div>
+                  <div class="reel-slide" data-slide="1">
+                    <img src="assets/images/office-services.jpg" alt="Gestión contable, nómina y servicios de notaría">
+                    <div class="reel-overlay">
+                      <span class="reel-caption-tag">Capítulo 02 · Gestión Continua</span>
+                      <p class="reel-caption-title">Impuestos, Payroll &amp; Bookkeeping, Seguros y Notaría</p>
+                    </div>
+                  </div>
+                  <div class="reel-slide" data-slide="2">
+                    <img src="assets/images/trades-network.jpg" alt="Red verificada de oficios y profesionales">
+                    <div class="reel-overlay">
+                      <span class="reel-caption-tag">Capítulo 03 · Red de Aliados</span>
+                      <p class="reel-caption-title">Conecta con constructores, electricistas, plomeros y especialistas
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="reel-controls" id="reel-controls">
+                <button type="button" class="reel-chapter-btn is-active" data-reel-index="0">1. Creación de
+                  Empresas</button>
+                <button type="button" class="reel-chapter-btn" data-reel-index="1">2. Gestión y Notaría</button>
+                <button type="button" class="reel-chapter-btn" data-reel-index="2">3. Red de Profesionales</button>
+                <button type="button" class="reel-chapter-btn" id="reel-toggle-btn" aria-pressed="true">Pausar
+                  reel</button>
+              </div>
+            </div>
+
+            <div class="media-copy">
+              <span class="eyebrow" style="color: var(--brand-gold-light);"><span class="diamond"
+                  aria-hidden="true"></span> Experiencia Visual</span>
+              <h3>Impulsa tu negocio con estructura sólida y aliados confiables</h3>
+              <p>
+                Combinamos asesoría fiscal y corporativa de primer nivel con acceso directo a especialistas verificados
+                en construcción, mantenimiento, electricidad, plomería y más.
+              </p>
+
+              <div class="media-gallery-thumbs" aria-label="Galería fotográfica">
+                <button type="button" class="media-thumb is-active" data-reel-index="0"
+                  aria-label="Ver imagen de asesoría empresarial">
+                  <img src="assets/images/corporate-consulting.jpg" alt="Asesoría empresarial">
+                </button>
+                <button type="button" class="media-thumb" data-reel-index="1"
+                  aria-label="Ver imagen de servicios de oficina y notaría">
+                  <img src="assets/images/office-services.jpg" alt="Contabilidad y notaría">
+                </button>
+                <button type="button" class="media-thumb" data-reel-index="2"
+                  aria-label="Ver imagen de red de profesionales">
+                  <img src="assets/images/trades-network.jpg" alt="Red de oficios">
+                </button>
+              </div>
+
+              <div style="margin-top: 1.5rem;">
+                <button type="button" class="btn btn--gold" data-tab-target="profesionales">
+                  Explorar Directorio de Profesionales
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1.5 Objetivos y Métricas -->
+      <section id="objetivos" class="section">
+        <div class="container">
+          <div class="section-header section-header--center reveal">
+            <span class="eyebrow"><span class="diamond" aria-hidden="true"></span> Objetivos Corporativos</span>
+            <h2 class="section-title">Metas claras enfocadas en tu crecimiento</h2>
+            <div class="editorial-divider"><span class="diamond" aria-hidden="true"></span></div>
+            <p class="section-lead">
+              Cada proceso está diseñado para darte claridad financiera, cumplimiento legal y acceso oportuno a talento
+              calificado.
+            </p>
+          </div>
+
+          <div class="metrics-strip">
+            <div class="metric-box reveal">
+              <div class="metric-value" data-count-target="5" data-count-suffix="">0</div>
+              <div class="metric-label">Áreas Corporativas Integradas</div>
+            </div>
+            <div class="metric-box reveal" data-delay="1">
+              <div class="metric-value" data-count-target="100" data-count-suffix="%">0%</div>
+              <div class="metric-label">Acompañamiento Desde Cero</div>
+            </div>
+            <div class="metric-box reveal" data-delay="2">
+              <div class="metric-value" data-count-target="7" data-count-suffix="+">0+</div>
+              <div class="metric-label">Categorías de Oficios Activos</div>
+            </div>
+            <div class="metric-box reveal" data-delay="3">
+              <div class="metric-value" data-count-target="24" data-count-suffix="h">0h</div>
+              <div class="metric-label">Respuesta Rápida en Cotizaciones</div>
+            </div>
+          </div>
+
+          <div class="objectives-grid">
+            <article class="objective-card reveal">
+              <span class="objective-num">01.</span>
+              <h3>Formalizar tu negocio sin fricciones</h3>
+              <p>Guiarte paso a paso en la elección de estructura (LLC o Corporación), tramitación de EIN y preparación
+                documental inicial.</p>
+            </article>
+            <article class="objective-card reveal" data-delay="1">
+              <span class="objective-num">02.</span>
+              <h3>Garantizar orden fiscal y contable</h3>
+              <p>Mantener tus impuestos personales y comerciales, libros contables y nómina al día para evitar
+                contratiempos y optimizar decisiones.</p>
+            </article>
+            <article class="objective-card reveal" data-delay="2">
+              <span class="objective-num">03.</span>
+              <h3>Blindar tu operación con seguros adecuados</h3>
+              <p>Asesorarte en coberturas esenciales de <em>Workers’ Compensation</em> y <em>Liability</em> ajustadas a
+                tu industria.</p>
+            </article>
+            <article class="objective-card reveal" data-delay="3">
+              <span class="objective-num">04.</span>
+              <h3>Conectar talento y oficios confiables</h3>
+              <p>Poner a tu alcance un directorio organizado de especialistas corporativos y trabajadores de oficios
+                listos para cotizar contigo.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1.6 Contacto (Replica Evolucionada de la Tarjeta Oscura del Flyer) -->
+      <section id="contacto" class="section section--alt">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="eyebrow"><span class="diamond" aria-hidden="true"></span> Contáctanos</span>
+            <h2 class="section-title">Hablemos sobre tu empresa o proyecto</h2>
+          </div>
+
+          <div class="contact-layout">
+            <aside class="flyer-contact-card reveal" aria-label="Información oficial de contacto">
+              <div>
+                <h3>Contáctanos</h3>
+                <a href="tel:+18137706121" class="flyer-phone-primary">(813) 770-6121</a>
+                <p class="flyer-phone-alt">
+                  Tel. alterno <a href="tel:+18135597744">(813) 559-7744</a>
+                </p>
+
+                <div class="flyer-contact-divider"></div>
+
+                <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
+                  <a class="btn btn--whatsapp btn--sm"
+                    href="https://wa.me/18137706121?text=Hola%20MEJ%20MULTISERVICES%20INC%2C%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n."
+                    target="_blank" rel="noopener noreferrer">
+                    Escribir por WhatsApp
+                  </a>
+                  <a class="btn btn--outline-light btn--sm" href="tel:+18137706121">
+                    Llamar ahora
+                  </a>
+                </div>
+              </div>
+
+              <div class="flyer-contact-bottom" style="margin-top: 2rem;">
+                <div class="flyer-contact-links">
+                  <a href="mailto:mejmultiservicesinc@gmail.com">mejmultiservicesinc@gmail.com</a>
+                  <a href="https://mejmultiservicesinc.com" target="_blank"
+                    rel="noopener noreferrer">mejmultiservicesinc.com</a>
+                </div>
+
+                <button type="button" class="qr-box" id="open-qr-btn" aria-label="Ampliar código QR de contacto">
+                  <img src="assets/images/qr-contacto.png" alt="Código QR de MEJ MULTISERVICES INC">
+                  <span>Ampliar QR</span>
+                </button>
+              </div>
+            </aside>
+
+            <div class="contact-form-card reveal" data-delay="1">
+              <h3>Envíanos un mensaje directo</h3>
+              <p class="form-hint" style="margin-top: 0.25rem; margin-bottom: 1.25rem;">
+                Completa tus datos y elige enviar la consulta directamente por WhatsApp o por correo electrónico.
+              </p>
+
+              <form id="home-contact-form" novalidate>
+                <div class="form-grid">
+                  <div class="form-field">
+                    <label class="form-label" for="contact-name">Nombre completo *</label>
+                    <input class="form-input" id="contact-name" name="name" type="text" required
+                      placeholder="Ej. Laura Gómez">
+                    <span class="form-error">Por favor ingresa tu nombre.</span>
+                  </div>
+                  <div class="form-field">
+                    <label class="form-label" for="contact-phone">Teléfono *</label>
+                    <input class="form-input" id="contact-phone" name="phone" type="tel" required
+                      placeholder="(813) 000-0000">
+                    <span class="form-error">Ingresa un teléfono de contacto válido.</span>
+                  </div>
+                  <div class="form-field">
+                    <label class="form-label" for="contact-email">Correo electrónico *</label>
+                    <input class="form-input" id="contact-email" name="email" type="email" required
+                      placeholder="tucorreo@ejemplo.com">
+                    <span class="form-error">Ingresa un correo electrónico válido.</span>
+                  </div>
+                  <div class="form-field">
+                    <label class="form-label" for="contact-service">Servicio de interés</label>
+                    <select class="form-select" id="contact-service" name="service">
+                      <option value="Creación de compañía (LLC / Corp / EIN)">Creación de compañía (LLC / Corp / EIN)
+                      </option>
+                      <option value="Impuestos (Personas o Negocios)">Impuestos (Personas o Negocios)</option>
+                      <option value="Nómina y contabilidad (Payroll & Bookkeeping)">Nómina y contabilidad (Payroll &amp;
+                        Bookkeeping)</option>
+                      <option value="Seguros para negocios (Workers' Comp / Liability)">Seguros para negocios (Workers’
+                        Comp / Liability)</option>
+                      <option value="Servicios de notaría">Servicios de notaría</option>
+                      <option value="Información sobre Red de Profesionales">Información sobre Red de Profesionales
+                      </option>
+                    </select>
+                  </div>
+                  <div class="form-field form-field--full">
+                    <label class="form-label" for="contact-message">¿En qué podemos ayudarte? *</label>
+                    <textarea class="form-textarea" id="contact-message" name="message" required
+                      placeholder="Cuéntanos brevemente tu proyecto o necesidad..."></textarea>
+                    <span class="form-error">Escribe un breve mensaje con tu consulta.</span>
+                  </div>
+                </div>
+
+                <div style="margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: 0.75rem;">
+                  <button type="submit" class="btn btn--primary" data-channel="whatsapp">Enviar por WhatsApp</button>
+                  <button type="button" class="btn btn--outline" id="contact-email-btn">Enviar por Correo</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ====================================================================
+         PESTAÑA 2: ENCUENTRA TU PROFESIONAL
+         ==================================================================== -->
+    <section id="panel-profesionales" class="tab-panel" aria-label="Encuentra tu Profesional">
+      <div class="directory-hero">
+        <div class="container directory-hero-split">
+          <div>
+            <span class="eyebrow directory-hero-eyebrow">
+              <span class="diamond" aria-hidden="true"></span> RED DE CLIENTES MEJ
+            </span>
+            <h1>Servicios recomendados de nuestros clientes</h1>
+            <p>
+              Apoya a emprendedores y negocios formalizados con MEJ Multiservices Inc. Filtra por categoría o busca el
+              servicio que necesitas.
+            </p>
+          </div>
+          <div class="directory-hero-photo">
+            <img src="assets/images/trades-network.jpg"
+              alt="Profesionales de construcción y electricidad revisando planos">
+          </div>
+        </div>
+      </div>
+
+      <div class="container" style="padding-bottom: 4.5rem;">
+        <!-- Barra de Filtros y Buscador -->
+        <div class="directory-toolbar">
+          <div class="search-controls-row">
+            <div class="search-input-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+              <label for="pro-search" class="sr-only">Buscar profesional por nombre, oficio o habilidad</label>
+              <input type="search" id="pro-search" class="form-input"
+                placeholder="Buscar por nombre, negocio, especialidad o servicio (ej. pintura, electricista, LLC)...">
+            </div>
+
+            <div>
+              <label for="pro-lang-filter" class="sr-only">Filtrar por idioma</label>
+              <select id="pro-lang-filter" class="form-select">
+                <option value="all">Todos los idiomas</option>
+                <option value="Español">Español</option>
+                <option value="Inglés">Inglés</option>
+                <option value="Bilingüe">Bilingüe (ES/EN)</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="pro-sort" class="sr-only">Ordenar resultados</label>
+              <select id="pro-sort" class="form-select">
+                <option value="featured">Orden: Destacados</option>
+                <option value="experience">Mayor experiencia</option>
+                <option value="name">Nombre (A-Z)</option>
+              </select>
+            </div>
+
+            <button type="button" class="btn btn--outline btn--sm" id="reset-filters-btn">Limpiar</button>
+          </div>
+
+          <!-- Categorías Dinámicas -->
+          <div class="category-chips-wrap" id="category-chips" aria-label="Filtrar por categoría">
+            <!-- Generado dinámicamente desde js/data/professionals.js -->
+          </div>
+        </div>
+
+        <!-- Barra de Conteo y Administración -->
+        <div class="directory-status-bar">
+          <p class="directory-results-count" id="directory-results-count" aria-live="polite">Cargando directorio...</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.6rem;">
+            <button type="button" class="btn btn--outline btn--sm" id="open-admin-btn">
+              Administrar Directorio
+            </button>
+          </div>
+        </div>
+
+        <!-- Contenedor de Resultados Diferenciados -->
+        <div id="directory-results">
+          <!-- Renderizado dinámico de tarjetas agrupadas -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER CORPORATIVO
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>MEJ MULTISERVICES INC</h3>
+          <p>
+            Te ayudamos a crear tu compañía desde cero. Respaldo corporativo de <strong>María Jiménez</strong> en
+            impuestos, LLC/EIN, nómina, contabilidad, seguros y notaría, junto con nuestra red de profesionales y
+            oficios.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <ul class="footer-links">
+            <li><button type="button" data-tab-target="inicio">Inicio</button></li>
+            <li><a href="#servicios" data-scroll-home="servicios">Servicios Corporativos</a></li>
+            <li><button type="button" data-tab-target="profesionales">Encuentra tu Profesional</button></li>
+            <li><a href="#contacto" data-scroll-home="contacto">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contacto Directo</h4>
+          <ul class="footer-links">
+            <li><a href="tel:+18137706121">Principal: (813) 770-6121</a></li>
+            <li><a href="tel:+18135597744">Alterno: (813) 559-7744</a></li>
+            <li><a href="mailto:mejmultiservicesinc@gmail.com">mejmultiservicesinc@gmail.com</a></li>
+            <li><a href="https://mejmultiservicesinc.com" target="_blank"
+                rel="noopener noreferrer">mejmultiservicesinc.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="current-year">2026</span> MEJ MULTISERVICES INC · Maria Jimenez. Todos los derechos
+          reservados.</span>
+        <span>Identidad corporativa y directorio profesional</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       MODAL 1: PERFIL INDIVIDUAL DEL PROFESIONAL
+       ====================================================================== -->
+  <div class="modal-backdrop" id="profile-modal" role="dialog" aria-modal="true" aria-labelledby="profile-modal-title"
+    hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow"><span class="diamond" aria-hidden="true"></span> Perfil Profesional</span>
+          <h2 id="profile-modal-title" style="font-size: 1.55rem; margin-top: 0.2rem;">Detalle del Profesional</h2>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="profile-modal" aria-label="Cerrar perfil">✕</button>
+      </div>
+      <div class="modal-body" id="profile-modal-body">
+        <!-- Contenido dinámico del perfil -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       MODAL 2: SOLICITUD DE COTIZACIÓN (CON IDENTIFICACIÓN AUTOMÁTICA)
+       ====================================================================== -->
+  <div class="modal-backdrop" id="quote-modal" role="dialog" aria-modal="true" aria-labelledby="quote-modal-title"
+    hidden>
+    <div class="modal-dialog modal-dialog--narrow">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow"><span class="diamond" aria-hidden="true"></span> Solicitud de Cotización</span>
+          <h2 id="quote-modal-title" style="font-size: 1.5rem; margin-top: 0.2rem;">Cotizar Servicio</h2>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="quote-modal"
+          aria-label="Cerrar formulario de cotización">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="quote-selected-pro" id="quote-selected-pro">
+          <!-- Identificación automática del profesional seleccionado -->
+        </div>
+
+        <form id="quote-request-form" novalidate>
+          <input type="hidden" id="quote-pro-id" name="proId">
+          <div class="form-grid">
+            <div class="form-field">
+              <label class="form-label" for="quote-client-name">Tu nombre completo *</label>
+              <input class="form-input" id="quote-client-name" name="clientName" type="text" required
+                placeholder="Ej. Carlos Ramírez">
+              <span class="form-error">Ingresa tu nombre.</span>
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="quote-client-phone">Teléfono / WhatsApp *</label>
+              <input class="form-input" id="quote-client-phone" name="clientPhone" type="tel" required
+                placeholder="(813) 000-0000">
+              <span class="form-error">Ingresa un teléfono válido.</span>
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="quote-client-email">Correo electrónico *</label>
+              <input class="form-input" id="quote-client-email" name="clientEmail" type="email" required
+                placeholder="correo@ejemplo.com">
+              <span class="form-error">Ingresa un correo válido.</span>
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="quote-urgency">Prioridad / Fecha estimada</label>
+              <select class="form-select" id="quote-urgency" name="urgency">
+                <option value="Normal (próximos días)">Normal (próximos días)</option>
+                <option value="Esta semana">Esta semana</option>
+                <option value="Urgente (24-48 horas)">Urgente (24-48 horas)</option>
+                <option value="Cotización planificada">Cotización planificada</option>
+              </select>
+            </div>
+            <div class="form-field form-field--full">
+              <label class="form-label" for="quote-location">Ciudad o zona del servicio / empresa</label>
+              <input class="form-input" id="quote-location" name="location" type="text"
+                placeholder="Ej. Tampa, Brandon, Orlando o Remoto">
+            </div>
+            <div class="form-field form-field--full">
+              <label class="form-label" for="quote-details">Describe lo que necesitas cotizar *</label>
+              <textarea class="form-textarea" id="quote-details" name="details" required
+                placeholder="Indica el alcance del trabajo, tipo de trámite o dimensiones aproximadas..."></textarea>
+              <span class="form-error">Describe brevemente tu solicitud para preparar la cotización.</span>
+            </div>
+          </div>
+
+          <div style="margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: 0.7rem;">
+            <button type="submit" class="btn btn--primary">Generar Solicitud de Cotización</button>
+          </div>
+        </form>
+
+        <div class="quote-result-panel" id="quote-result-panel" hidden>
+          <!-- Acciones reales tras generar la solicitud: WhatsApp, Email, Copiar -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       MODAL 3: ADMINISTRACIÓN LOCAL DEL DIRECTORIO (AGREGAR / EDITAR / ELIMINAR)
+       ====================================================================== -->
+  <div class="modal-backdrop" id="admin-modal" role="dialog" aria-modal="true" aria-labelledby="admin-modal-title"
+    hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow"><span class="diamond" aria-hidden="true"></span> Gestión Fácil</span>
+          <h2 id="admin-modal-title" style="font-size: 1.5rem; margin-top: 0.2rem;">Administrar Directorio de
+            Profesionales</h2>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="admin-modal"
+          aria-label="Cerrar panel de administración">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="form-hint" style="margin-bottom: 1rem;">
+          Agrega, edita o elimina profesionales y especialidades. Los cambios se guardan al instante en tu navegador y
+          puedes exportar el archivo <code>professionals.js</code> actualizado para conservarlos permanentemente en tu
+          proyecto.
+        </p>
+
+        <div class="admin-pro-list" id="admin-pro-list">
+          <!-- Lista de profesionales editables -->
+        </div>
+
+        <form id="admin-pro-form" novalidate style="padding-top: 1rem; border-top: 1px solid var(--brand-border);">
+          <input type="hidden" id="admin-edit-id">
+          <h3 id="admin-form-heading" style="font-size: 1.25rem; margin-bottom: 0.85rem;">Agregar nuevo profesional</h3>
+          <div class="form-grid">
+            <div class="form-field">
+              <label class="form-label" for="admin-name">Nombre completo *</label>
+              <input class="form-input" id="admin-name" type="text" required placeholder="Ej. Andrés Morales">
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="admin-business-name">Nombre comercial / Empresa</label>
+              <input class="form-input" id="admin-business-name" type="text"
+                placeholder="Ej. Solís Painting &amp; Finishes LLC">
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="admin-group">Segmento *</label>
+              <select class="form-select" id="admin-group" required>
+                <option value="oficios">Red de Clientes MEJ (Oficios y Especialidades)</option>
+                <option value="corporativo">Servicios Corporativos MEJ</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="admin-category">Categoría / Especialidad *</label>
+              <select class="form-select" id="admin-category" required>
+                <!-- Dinámico desde las categorías -->
+              </select>
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="admin-custom-category">O crear nueva categoría</label>
+              <input class="form-input" id="admin-custom-category" type="text"
+                placeholder="Ej. Carpinteros / Techadores">
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="admin-specialty-label">Etiqueta de especialidad en tarjeta</label>
+              <input class="form-input" id="admin-specialty-label" type="text" placeholder="Ej. Pintura (opcional)">
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="admin-client-since">Año de inicio como cliente MEJ</label>
+              <input class="form-input" id="admin-client-since" type="text" placeholder="Ej. 2021 o 2024">
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="admin-verified">Estado de verificación</label>
+              <select class="form-select" id="admin-verified">
+                <option value="true">Cliente MEJ Verificado</option>
+                <option value="false">No verificado</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="admin-role">Título profesional *</label>
+              <input class="form-input" id="admin-role" type="text" required placeholder="Ej. Electricista Certificado">
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="admin-exp">Años de experiencia *</label>
+              <input class="form-input" id="admin-exp" type="number" min="1" max="60" value="5" required>
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="admin-zone">Ubicación / Ciudad</label>
+              <input class="form-input" id="admin-zone" type="text" value="Tampa, FL">
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="admin-lang">Idiomas</label>
+              <select class="form-select" id="admin-lang">
+                <option value="Bilingüe">Bilingüe (ES/EN)</option>
+                <option value="Español">Español</option>
+                <option value="Inglés">Inglés</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="admin-photo">Fotografía (ruta o URL)</label>
+              <input class="form-input" id="admin-photo" type="text"
+                placeholder="Ej. assets/images/professionals/foto.jpg">
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="admin-whatsapp">Número de WhatsApp (cotizaciones)</label>
+              <input class="form-input" id="admin-whatsapp" type="tel"
+                placeholder="Ej. 18137706121 (opcional, usa MEJ si está vacío)">
+            </div>
+            <div class="form-field form-field--full">
+              <label class="form-label" for="admin-mej-services">Servicios contratados con MEJ</label>
+              <input class="form-input" id="admin-mej-services" type="text"
+                placeholder="Ej. Registro de empresas - Impuestos - Seguros para negocios.">
+            </div>
+            <div class="form-field form-field--full">
+              <label class="form-label" for="admin-contact-info">Información de contacto adicional (teléfono /
+                correo)</label>
+              <input class="form-input" id="admin-contact-info" type="text"
+                placeholder="Opcional: (813) 000-0000 · correo@negocio.com">
+            </div>
+            <div class="form-field form-field--full">
+              <label class="form-label" for="admin-short-desc">Descripción breve para la tarjeta</label>
+              <textarea class="form-textarea" id="admin-short-desc" style="min-height: 78px;"
+                placeholder="Resumen breve que aparecerá en la tarjeta del directorio..."></textarea>
+            </div>
+            <div class="form-field form-field--full">
+              <label class="form-label" for="admin-bio">Presentación completa / Descripción del perfil *</label>
+              <textarea class="form-textarea" id="admin-bio" required
+                placeholder="Describe su experiencia, proyectos realizados y enfoque de trabajo..."></textarea>
+            </div>
+            <div class="form-field form-field--full">
+              <label class="form-label" for="admin-skills">Conocimientos y habilidades (separados por coma) *</label>
+              <input class="form-input" id="admin-skills" type="text" required
+                placeholder="Ej. Cableado comercial, Paneles 200A, Inspecciones">
+            </div>
+            <div class="form-field form-field--full">
+              <label class="form-label" for="admin-services-offered">Servicios que realiza (separados por coma)</label>
+              <input class="form-input" id="admin-services-offered" type="text"
+                placeholder="Ej. Pintura interior, Fachadas, Restauración de gabinetes">
+            </div>
+            <div class="form-field form-field--full">
+              <label class="form-label" for="admin-work-approach">Cómo desarrolla sus trabajos</label>
+              <textarea class="form-textarea" id="admin-work-approach" style="min-height: 78px;"
+                placeholder="Explica su metodología de trabajo, tiempos y garantía de calidad..."></textarea>
+            </div>
+            <div class="form-field form-field--full">
+              <label class="form-label" for="admin-experience-highlights">Experiencia laboral / Trayectoria (una línea
+                por punto)</label>
+              <textarea class="form-textarea" id="admin-experience-highlights" style="min-height: 86px;"
+                placeholder="Ej. Más de 10 años en proyectos residenciales y comerciales.&#10;Atención puntual con garantía por escrito."></textarea>
+            </div>
+          </div>
+
+          <div style="margin-top: 1rem; display: flex; flex-wrap: wrap; gap: 0.6rem;">
+            <button type="submit" class="btn btn--primary btn--sm" id="admin-submit-btn">Guardar Profesional</button>
+            <button type="button" class="btn btn--outline btn--sm" id="admin-cancel-edit-btn" hidden>Cancelar
+              edición</button>
+            <button type="button" class="btn btn--gold btn--sm" id="admin-export-btn">Exportar professionals.js</button>
+            <button type="button" class="btn btn--outline btn--sm" id="admin-reset-btn">Restaurar base inicial</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       MODAL 4: CÓDIGO QR AMPLIADO
+       ====================================================================== -->
+  <div class="modal-backdrop" id="qr-modal" role="dialog" aria-modal="true" aria-labelledby="qr-modal-title" hidden>
+    <div class="modal-dialog modal-dialog--narrow" style="max-width: 390px; text-align: center;">
+      <div class="modal-header">
+        <h2 id="qr-modal-title" style="font-size: 1.25rem;">Código QR — MEJ MULTISERVICES INC</h2>
+        <button type="button" class="modal-close" data-close-modal="qr-modal" aria-label="Cerrar código QR">✕</button>
+      </div>
+      <div class="modal-body">
+        <img src="assets/images/qr-contacto.png" alt="Código QR ampliado de MEJ MULTISERVICES INC"
+          style="width: 240px; margin-inline: auto; border-radius: 8px; border: 1px solid var(--brand-border);">
+        <p class="form-hint" style="margin-top: 0.9rem;">Escanea con la cámara de tu teléfono para acceder rápidamente a
+          los datos de contacto de María Jiménez.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast de Notificaciones -->
+  <div class="toast" id="app-toast" role="status" aria-live="polite"></div>
+
+  <!-- Scripts JavaScript Puro (Orden modular compatible con file:// y http://) -->
+  <script defer src="js/data/services.js"></script>
+  <script defer src="js/data/professionals.js"></script>
+  <script defer src="js/modules/ui.js"></script>
+  <script defer src="js/modules/tabs.js"></script>
+  <script defer src="js/modules/home.js"></script>
+  <script defer src="js/modules/directory.js"></script>
+  <script defer src="js/modules/profileModal.js"></script>
+  <script defer src="js/modules/quoteForm.js"></script>
+  <script defer src="js/modules/admin.js"></script>
+  <script defer src="js/modules/animations.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+
+</html>

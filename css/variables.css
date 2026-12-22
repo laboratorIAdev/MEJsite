@@ -1,0 +1,84 @@
+/* ==========================================================================
+   MEJ MULTISERVICES INC — Design Tokens (Identidad Oficial del Logo)
+   ========================================================================== */
+
+:root {
+  /* Neutros Derivados de Blanco, Negro y Turquesa */
+  --bg-cream: #F8FAFA;
+  --bg-cream-alt: #F0F5F5;
+  --bg-sand: #E6EFEF;
+  --bg-white: #FFFFFF;
+
+  /* Colores Corporativos del Logo */
+  --brand-dark: #111111;
+  --brand-dark-elevated: #1E2525;
+  --brand-teal: #07878A;
+  --brand-teal-dark: #056669;
+  --brand-teal-soft: #E7F3F3;
+
+  /* Acentos Dorados y Marcos */
+  --brand-gold: #D5A600;
+  --brand-gold-dark: #9B7700;
+  --brand-gold-light: #F3E29A;
+  --brand-border: #D1DCDC;
+  --brand-border-subtle: rgba(17, 17, 17, 0.1);
+
+  /* Tipografía y Legibilidad */
+  --text-heading: #111111;
+  --text-body: #323A3A;
+  --text-muted: #5C6869;
+  --text-on-dark: #FFFFFF;
+  --text-on-dark-muted: #CBD6D6;
+
+  /* Estados Funcionales */
+  --status-success: #056669;
+  --status-success-bg: #E7F3F3;
+  --status-warning: #9B7700;
+  --status-warning-bg: #FBF6E2;
+  --status-error: #A63A3A;
+  --status-error-bg: #FCEAEA;
+
+  /* Familias Tipográficas (con respaldo offline) */
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', Times, serif;
+  --font-sans: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+
+  /* Escala Tipográfica Fluida */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.35rem;
+  --text-2xl: clamp(1.5rem, 2.4vw, 2.15rem);
+  --text-3xl: clamp(2rem, 3.4vw, 2.9rem);
+  --text-4xl: clamp(2.4rem, 4.4vw, 3.75rem);
+
+  /* Espaciado y Contenedor */
+  --container-max: 1220px;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 3rem;
+  --space-10: 4.5rem;
+  --space-12: 6rem;
+
+  /* Radios y Sombras */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --shadow-sm: 0 4px 14px rgba(17, 17, 17, 0.05);
+  --shadow-md: 0 12px 30px rgba(17, 17, 17, 0.08);
+  --shadow-lg: 0 24px 54px rgba(17, 17, 17, 0.14);
+  --shadow-gold: 0 10px 26px rgba(213, 166, 0, 0.24);
+
+  /* Transiciones */
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-smooth);
+  --transition-base: 320ms var(--ease-smooth);
+  --transition-slow: 550ms var(--ease-smooth);
+}
